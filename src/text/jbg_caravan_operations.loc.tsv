@@ -1,0 +1,17 @@
+key	text	tooltip
+#Loc;1;text/jbg_caravan_operations.loc		
+event_feed_strings_text_jbg_caravan_ops_blueprint_title	Caravan Acquisition Delivered	false
+event_feed_strings_text_jbg_caravan_ops_blueprint_primary	Foreign blueprints reached Cathay.	false
+event_feed_strings_text_jbg_caravan_ops_blueprint_secondary	Faction research rate increased by 10% for 10 turns.	false
+event_feed_strings_text_jbg_caravan_ops_dragon_title	Dragon Egg Hatched	false
+event_feed_strings_text_jbg_caravan_ops_dragon_primary	The delivered egg has awakened.	false
+event_feed_strings_text_jbg_caravan_ops_dragon_secondary	A Sun Dragon joined the faction leader's army.	false
+event_feed_strings_text_jbg_caravan_ops_dragon_gold_title	Dragon Egg Delivered	false
+event_feed_strings_text_jbg_caravan_ops_dragon_gold_primary	No place was available in the faction leader's army.	false
+event_feed_strings_text_jbg_caravan_ops_dragon_gold_secondary	The Imperial Menagerie paid 5000 instead.	false
+event_feed_strings_text_jbg_caravan_ops_goods_title	Regional Goods Delivered	false
+event_feed_strings_text_jbg_caravan_ops_goods_primary	The caravan's regional merchandise reached its destination.	false
+event_feed_strings_text_jbg_caravan_ops_goods_secondary	The promised delivery premiums were added to the treasury.	false
+event_feed_strings_text_jbg_caravan_ops_republic_title	A New Republic Joins Cathay	false
+event_feed_strings_text_jbg_caravan_ops_republic_primary	The local reform movement has proclaimed a new government.	false
+event_feed_strings_text_jbg_caravan_ops_republic_secondary	The faction and its territories have joined Cathay through confederation.	false

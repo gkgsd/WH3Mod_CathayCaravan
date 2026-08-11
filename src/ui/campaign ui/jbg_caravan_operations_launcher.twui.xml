@@ -1,0 +1,99 @@
+<?xml version="1.0"?>
+<layout
+	version="142"
+	comment="Compact native-style launcher for Caravan Operations"
+	precache_condition="">
+	<hierarchy>
+		<root this="D51BE64A-94F1-4D06-A3211A48C86FC626">
+			<jbg_caravan_operations_icon this="ED5948E4-7689-4845-98105E60A92ADF6C"/>
+		</root>
+	</hierarchy>
+	<components>
+		<jbg_caravan_operations_icon
+			this="ED5948E4-7689-4845-98105E60A92ADF6C"
+			id="jbg_caravan_operations_icon"
+			template_id="round_small_button"
+			part_of_template="true"
+			uniqueguid_in_template="82F58892-7F49-4844-B36443AED497BEEF"
+			uniqueguid="ED5948E4-7689-4845-98105E60A92ADF6C"
+			dimensions="44.00,44.00"
+			offset="0.00,0.00"
+			priority="80"
+			sound_category="UI_GBL_HUD_Generic_Accept_Confirm">
+			<state_uniqueguids>
+				<state_uniqueguid name="active" uniqueguid="83AFA01A-B9CC-4D2B-B4D61F7098D17F88"/>
+				<state_uniqueguid name="down" uniqueguid="B834D4EA-1667-4C20-91EA2C39149D98E3"/>
+				<state_uniqueguid name="down_off" uniqueguid="A60BF0D3-1605-4EA6-9D005AE898CFCC8E"/>
+				<state_uniqueguid name="hover" uniqueguid="B19EBA6F-4C1A-43EB-B85CDAC37AD8FFB3"/>
+				<state_uniqueguid name="inactive" uniqueguid="BBBAC495-04A6-488F-A0AAFF61E57A6A8F"/>
+			</state_uniqueguids>
+			<component_image_uniqueguids>
+				<component_image_uniqueguid
+					name="ui/skins/default/jbg_caravan_operations/icons/icon_caravan_operations.png"
+					uniqueguid="693E3099-E7EA-478D-BB46E0DA7497B43A"/>
+				<component_image_uniqueguid name="ui/skins/default/button_round_small_pressed.png" uniqueguid="85EB9047-3882-47CA-B1B05839AB65073A"/>
+				<component_image_uniqueguid name="ui/skins/default/button_round_small_hover.png" uniqueguid="AC86BF61-C6A2-4F94-9245F38A08697897"/>
+				<component_image_uniqueguid name="ui/skins/default/button_round_small_active.png" uniqueguid="95E314D2-6639-466B-85EAD312F77EC86D"/>
+				<component_image_uniqueguid name="ui/skins/default/button_round_small_inactive.png" uniqueguid="5441B480-DB94-481A-BE83748AA55E7596"/>
+				<component_image_uniqueguid name="ui/skins/default/button_round_small_underlay.png" uniqueguid="C07DC928-5714-4CA0-A80A5D01958A4D79"/>
+			</component_image_uniqueguids>
+			<callbacks_with_context>
+				<callback_with_context callback_id="Button"/>
+				<callback_with_context callback_id="CallbackAnimTrigger"/>
+			</callbacks_with_context>
+			<user_properties>
+				<property name="disable_override" value="resizable"/>
+				<property name="disable_override0" value="CallbackAnimTrigger"/>
+				<property name="dynamic_image" value="0"/>
+				<property name="override_sound" value=""/>
+			</user_properties>
+			<localised_texts>
+				<localised_text/>
+				<localised_text state="active" is_text_localised="false"/>
+				<localised_text state="down" is_text_localised="false"/>
+				<localised_text state="down_off" is_text_localised="false"/>
+				<localised_text state="hover" is_text_localised="false"/>
+				<localised_text state="inactive" is_text_localised="false"/>
+			</localised_texts>
+			<override_images>
+				<element value="ui/skins/default/jbg_caravan_operations/icons/icon_caravan_operations.png"/>
+				<element value="ui/skins/default/button_round_small_pressed.png"/>
+				<element value="ui/skins/default/button_round_small_hover.png"/>
+				<element value="ui/skins/default/button_round_small_active.png"/>
+				<element value="ui/skins/default/button_round_small_inactive.png"/>
+				<element value="ui/skins/default/button_round_small_underlay.png"/>
+				<element value=""/>
+			</override_images>
+		</jbg_caravan_operations_icon>
+		<root
+			this="D51BE64A-94F1-4D06-A3211A48C86FC626"
+			id="root"
+			tooltipslocalised="true"
+			uniqueguid="D51BE64A-94F1-4D06-A3211A48C86FC626"
+			currentstate="5544E5E9-C704-4A6B-B02EA3358C84D8C0"
+			defaultstate="5544E5E9-C704-4A6B-B02EA3358C84D8C0">
+			<componentimages>
+				<component_image this="FDF6B03F-EBC6-4AB9-8F9649FA110D389E" uniqueguid="FDF6B03F-EBC6-4AB9-8F9649FA110D389E"/>
+			</componentimages>
+			<states>
+				<newstate
+					this="5544E5E9-C704-4A6B-B02EA3358C84D8C0"
+					name="NewState"
+					width="1600"
+					height="900"
+					interactive="true"
+					uniqueguid="5544E5E9-C704-4A6B-B02EA3358C84D8C0">
+					<imagemetrics>
+						<image
+							this="9089E92D-03EF-4091-8F69BD2B8EC27A6C"
+							uniqueguid="9089E92D-03EF-4091-8F69BD2B8EC27A6C"
+							componentimage="FDF6B03F-EBC6-4AB9-8F9649FA110D389E"
+							width="1280"
+							height="1024"
+							colour="#F0F0F0FF"/>
+					</imagemetrics>
+				</newstate>
+			</states>
+		</root>
+	</components>
+</layout>

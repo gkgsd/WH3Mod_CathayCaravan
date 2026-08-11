@@ -1,0 +1,18 @@
+# Disposable UI probes and RPFM round-trip verification output.
+roundtrip*/
+runtime_pack_probe/
+
+# Local pack backups and intermediate test builds.
+*.pack.bak
+*_test.pack
+jbg_caravan_operations_v*.pack
+jbg_caravan_operations_installed_*.pack
+jbg_caravan_operations_mvp_pre_*.pack
+
+# Local editor metadata.
+*.log
+
+# Local game extracts and research references (not mod source).
+reference_ui/
+research/
+vanilla_scripts/
